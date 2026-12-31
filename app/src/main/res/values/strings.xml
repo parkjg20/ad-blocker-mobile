@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">광고 차단기</string>
+    <string name="status_on">차단 켜짐</string>
+    <string name="status_off">차단 꺼짐</string>
+    <string name="start">차단 시작</string>
+    <string name="stop">차단 중지</string>
+    <string name="stats">차단 %1$d건 / 전체 DNS 요청 %2$d건</string>
+    <string name="update_list">차단 목록 업데이트</string>
+    <string name="updating">내려받는 중…</string>
+    <string name="update_done">차단 목록을 업데이트했습니다</string>
+    <string name="update_failed">내려받지 못했습니다. 네트워크를 확인해 주세요</string>
+    <string name="list_builtin">기본 목록만 사용 중 (전체 목록은 아직 내려받지 않음)</string>
+    <string name="list_loaded">도메인 %1$d개 · %2$s 업데이트</string>
+    <string name="list_saved">전체 목록 저장됨 · %1$s 업데이트</string>
+    <string name="recent_title">최근 차단한 도메인</string>
+    <string name="recent_empty">아직 없습니다</string>
+    <string name="consent_needed">VPN 연결을 허용해야 차단을 시작할 수 있습니다</string>
+    <string name="private_dns_warning">기기의 비공개 DNS에 호스트 이름이 지정돼 있어 차단이 제대로 동작하지 않습니다. 설정 → 네트워크 및 인터넷 → 비공개 DNS를 \'자동\' 또는 \'사용 안 함\'으로 바꿔 주세요.</string>
+    <string name="channel_name">차단 상태</string>
+    <string name="notification_title">광고 차단이 켜져 있습니다</string>
+</resources>
